@@ -1,0 +1,4 @@
+interface:
+  display_name: "DeckCraft"
+  short_description: "Professional diagram-first presentations"
+  default_prompt: "Use $deckcraft to create a concise, diagram-first presentation from this brief."
